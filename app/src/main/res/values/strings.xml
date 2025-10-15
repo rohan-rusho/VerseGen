@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">VerseGen</string>
+    <string-array name="poem_topics">
+        <item>Love</item>
+        <item>Nature</item>
+        <item>Hope</item>
+        <item>Friendship</item>
+        <item>Sunrise</item>
+        <item>Rain</item>
+        <item>Journey</item>
+        <item>Winter</item>
+        <item>Summer</item>
+        <item>Birds</item>
+        <item>Ocean</item>
+        <item>Stars</item>
+        <item>Memories</item>
+        <item>Dreams</item>
+        <item>Peace</item>
+        <item>Music</item>
+        <item>Forest</item>
+        <item>River</item>
+        <item>Mountain</item>
+        <item>City</item>
+        <!-- ... Add more up to 200 topics ... -->
+    </string-array>
+    <string-array name="poem_styles">
+        <item>Haiku</item>
+        <item>Rhymed</item>
+        <item>Free Verse</item>
+    </string-array>
+</resources>
